@@ -31,9 +31,9 @@ create table "user_health" (
 
 create table "chat_channel" (
     "id" bigint primary key,
+    "ownerId" bigint not null,
     "type" varchar(8) not null,
     "name" varchar(32) not null,
-    "owner" bigint not null,
     "password" varchar(32) not null
 );
 
